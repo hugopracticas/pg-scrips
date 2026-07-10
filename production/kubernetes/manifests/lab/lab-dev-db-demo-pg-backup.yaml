@@ -23,5 +23,5 @@ spec:
           volumes:
             - name: lab-dev-db-demo-pg-backup-backup
               nfs:
-                server: 10.207.12.40
-                path: /mdbs_backup1/lab-dev-db-demo
+                server: 10.207.12.41
+                path: /mdbs_backup/lab-dev-db-demo

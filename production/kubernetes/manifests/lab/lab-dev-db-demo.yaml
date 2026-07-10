@@ -63,9 +63,9 @@ spec:
             type: DirectoryOrCreate
         - name: lab-dev-db-demo-backup
           nfs:
-            server: 10.207.12.40
-            path: /mdbs_backup1/lab-dev-db-demo
+            server: 10.207.12.41
+            path: /mdbs_backup/lab-dev-db-demo
         - name: lab-dev-db-demo-extra
           nfs:
-            server: 10.207.12.40
-            path: /mdbs_shared/scripts/database/configuration/postgresql_conf/template/pg_config
+            server: 10.207.12.41
+            path: /mdbs_shared1/scripts/database/configuration/postgresql_conf/template/pg_config
